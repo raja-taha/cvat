@@ -18,6 +18,8 @@ from django.core.handlers.asgi import ASGIHandler
 
 import cvat.utils.remote_debugger as debug
 
+import utils.transport
+import utils.session
 os.environ.setdefault("DJANGO_SETTINGS_MODULE", "cvat.settings.development")
 
 application = get_asgi_application()
